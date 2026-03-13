@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>เว็บไซต์ของฉัน</title>
+
+    <style>
+        body{
+            background-color: #f0f8ff;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1{
+            color: darkblue;
+        }
+
+        img{
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        button{
+            padding: 10px;
+            margin: 5px;
+        }
+    </style>
+
+    <script>
+        function showWelcome(){
+            alert("ยินดีต้อนรับสู่เว็บไซต์ของฉัน");
+        }
+
+        function sayHello(){
+            var name = document.getElementById("username").value;
+            document.getElementById("result").innerHTML =
+            "สวัสดี " + name + " ยินดีต้อนรับ";
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h1>เว็บไซต์แนะนำการเรียน Web Technology</h1>
+
+   <img src="myphoto.jpg" alt="รูปภาพของฉัน">
+    <p>
+        เว็บไซต์นี้สร้างขึ้นเพื่อทดลองการใช้ HTML CSS และ JavaScript
+        สำหรับการพัฒนาเว็บไซต์เบื้องต้น
+    </p>
+
+    <h3>สิ่งที่ใช้สร้างเว็บไซต์</h3>
+
+    <ul>
+        <li>HTML สำหรับโครงสร้างเว็บ</li>
+        <li>CSS สำหรับตกแต่งหน้าเว็บ</li>
+        <li>JavaScript สำหรับการโต้ตอบกับผู้ใช้</li>
+    </ul>
+
+    <p>
+        เรียนรู้เพิ่มเติมได้ที่
+        <a href="https://www.w3schools.com" target="_blank">
+        W3Schools
+        </a>
+    </p>
+
+    <hr>
+
+    <button onclick="showWelcome()">แสดงข้อความต้อนรับ</button>
+
+    <br><br>
+
+    <input type="text" id="username" placeholder="กรอกชื่อของคุณ">
+    <button onclick="sayHello()">ทักทาย</button>
+
+    <p id="result"></p>
+
+</body>
+</html>
